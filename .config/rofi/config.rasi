@@ -24,12 +24,12 @@ configuration {
 }
 
 window {
-    location:    north;
+    location:    south;
     width:       600px;
     background-color: @background;
-    border:      2px 2px 2px 2px;
+    border:      2px 2px 0px 2px;
     border-color: @primary;
-    border-radius: 0px 0px 16px 16px;
+    border-radius: 16px 16px 0px 0px;
     padding:     8px;
 }
 
@@ -62,7 +62,7 @@ listview {
     columns:    1;
     lines:      8;
     spacing:    4px;
-    fixed-height: false;
+    fixed-height: true;
     scrollbar:  false;
 }
 

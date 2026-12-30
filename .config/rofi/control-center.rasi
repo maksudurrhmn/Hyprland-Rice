@@ -15,12 +15,12 @@ configuration {
 }
 
 window {
-    location: north;
+    location: south;
     width: 440px;
     background-color: @background;
-    border: 2px 2px 2px 2px;
+    border: 2px 2px 0px 2px;
     border-color: @primary;
-    border-radius: 0px 0px 16px 16px;
+    border-radius: 16px 16px 0px 0px;
     padding: 12px;
 }
 
@@ -34,18 +34,18 @@ inputbar {
     background-color: @surface-container-low;
     border-radius: 10px;
     padding: 12px 14px;
-    spacing: 10px;
-    children: [ prompt, entry ];
+    spacing: 0px;
+    children: [ dummy, prompt, dummy ];
+}
+
+dummy {
+    expand: true;
 }
 
 prompt {
     text-color: @primary;
     font: "JetBrainsMono Nerd Font Bold 11";
-}
-
-entry {
-    placeholder: "Search...";
-    placeholder-color: @outline;
+    expand: false;
 }
 
 listview {
@@ -60,6 +60,7 @@ element {
     padding: 12px 14px;
     border-radius: 10px;
     spacing: 10px;
+  
 }
 
 element normal.normal {

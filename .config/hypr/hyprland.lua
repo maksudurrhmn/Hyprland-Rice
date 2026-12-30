@@ -1,24 +1,24 @@
--- Requires
+-- ==========================================
+-- Hyprland Configuration
+-- ==========================================
+
+-- Hardware and environment
 require("modules.monitor")
+require("modules.env")
+require("modules.input")
+
+-- Startup and keybindings
 require("modules.autostart")
 require("modules.keybinds")
-require("modules.input")
-require("modules.env")
-require("modules.misc")
-require("modules.windowrules")
+
+-- Rules
+require("modules.window-rules")
+require("modules.layer-rules")
+
+-- Appearance and animations
 require("modules.decoration")
+require("modules.animations")
 
--- Layouts
-hl.config({
-	dwindle = {
-		preserve_split = true,
-	},
-
-	master = {
-		new_status = "master",
-	},
-
-	scrolling = {
-		fullscreen_on_one_column = true,
-	},
-})
+-- Layouts and miscellaneous settings
+require("modules.layouts")
+require("modules.misc")

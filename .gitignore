@@ -18,6 +18,7 @@ Videos
 .gitconfig
 .gnupg
 .bash_history
+.npm
 .config/VSCodium
 .config/mozilla
 .config/mozilla/firefox
@@ -30,3 +31,10 @@ Videos
 .config/user-dirs.dirs
 .config/user-dirs.locale
 .config/shelly
+.config/create-next-app-nodejs
+.config/nextjs-nodejs
+.config/easyeffects
+.config/opencode
+.config/yay
+.config/nautilus
+.config/btop
